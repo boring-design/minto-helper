@@ -1,8 +1,12 @@
-# minto Helper
+<p align="center">
+  <img src="logo.png" width="128" alt="minto">
+</p>
 
-[minto](https://apps.apple.com/app/id6749605275) is a Mac menu bar app that shows the tokens, cost and plan limits of your AI coding tools.
+<h1 align="center">minto Helper</h1>
 
-minto Helper is a free, optional add-on for Antigravity users. It lets minto show your Antigravity plan limits. It runs the agy CLI on your Mac, doesn't read your credentials, and connects to nothing itself.
+[**minto**](https://apps.apple.com/app/id6749605275) is a Mac menu bar app for your AI coding tools: Claude Code, Codex, Antigravity and more. It shows tokens, what they're worth at API prices, and your plan limits, with desktop widgets. Get it on the [Mac App Store](https://apps.apple.com/app/id6749605275).
+
+**minto Helper** is a free, optional add-on for Antigravity users. It lets minto show your Antigravity plan limits. It runs the agy CLI on your Mac, doesn't read your credentials, and connects to nothing itself.
 
 ## Install
 
